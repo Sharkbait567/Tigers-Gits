@@ -1,0 +1,17 @@
+App(
+    appid="meal_quest",
+    name="Meal Quest",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="meal_quest_app",
+    requires=[
+        "gui",
+        "storage",
+        "notification",
+    ],
+    stack_size=2 * 1024,
+    fap_category="Tools",
+    fap_icon="icon.png",
+    fap_version="0.1",
+    fap_author="Tiger Manzueta",
+    fap_description="Gamified meal tracker: beeps at Meal 1, 2 and 3, a critter eats fish and squid when you log a meal.",
+)
