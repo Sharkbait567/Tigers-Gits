@@ -1,0 +1,12 @@
+App(
+    appid="flipper_swolenator",
+    name="Flipper Swolenator",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="swolenator_main",
+    requires=["gui", "storage", "notification", "bt"],
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_version="0.2",
+    fap_description="Interval timer, OPM Workout Challenge counter, and phone/watch step link",
+    sources=["swolenator.c"],
+)
